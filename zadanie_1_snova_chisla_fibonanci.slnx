@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zadanie_1_snova_chisla_fibonanci/zadanie_1_snova_chisla_fibonanci.vcxproj" />
+</Solution>
